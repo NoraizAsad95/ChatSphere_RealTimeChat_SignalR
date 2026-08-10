@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="API/ChatSphere.API.csproj" />
+  <Project Path="Application/ChatSphere.Application.csproj" />
+  <Project Path="Domain/ChatSphere.Domain.csproj" />
+  <Project Path="Infrastructure/ChatSphere.Infrastructure.csproj" />
+</Solution>
