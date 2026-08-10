@@ -7,7 +7,7 @@ namespace ChatSphere.Domain.Entities
 {
     public class Message
     {
-        public Guid Id { get; set; } = Guid.NewGuid(); 
+        public Guid MessageId { get; set; } = Guid.NewGuid(); 
         public DateTime SentAt { get; set; } = DateTime.UtcNow;
         public Guid ConversationId { get; set; }
         public Conversation Conversation { get; set; } = null!;

@@ -7,7 +7,7 @@ namespace ChatSphere.Domain.Entities
 {
     public class Conversation
     {
-        public Guid Id { get; set; } = Guid.NewGuid(); 
+        public Guid ConversationId { get; set; } = Guid.NewGuid(); 
         public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
         public string? Title { get; set; }  // Only used for Group chats
         public ConversationType Type { get; set; }
